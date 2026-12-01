@@ -1,0 +1,16 @@
+{
+  "CVE-2014-0160": {"cwe": "CWE-125", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"},
+  "CVE-2016-2183": {"cwe": "CWE-200", "epss": 0.03, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"},
+  "CVE-2017-0144": {"cwe": "CWE-20", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"},
+  "CVE-2018-1335": {"cwe": "CWE-78", "epss": 0.93, "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"},
+  "CVE-2019-0708": {"cwe": "CWE-416", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"},
+  "CVE-2020-1472": {"cwe": "CWE-330", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"},
+  "CVE-2021-34527": {"cwe": "CWE-269", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"},
+  "CVE-2021-41773": {"cwe": "CWE-22", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"},
+  "CVE-2021-44228": {"cwe": "CWE-917", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"},
+  "CVE-2022-0778": {"cwe": "CWE-835", "epss": 0.05, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"},
+  "CVE-2022-26134": {"cwe": "CWE-917", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"},
+  "CVE-2023-48795": {"cwe": "CWE-354", "epss": 0.60, "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"},
+  "CVE-2023-4966": {"cwe": "CWE-119", "epss": 0.94, "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"},
+  "CVE-2024-6387": {"cwe": "CWE-364", "epss": 0.40, "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"}
+}

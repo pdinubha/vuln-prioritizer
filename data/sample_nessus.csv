@@ -1,0 +1,22 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name
+156860,CVE-2021-44228,10.0,Critical,10.0.1.10,tcp,8080,Apache Log4j Remote Code Execution (Log4Shell)
+156860,CVE-2021-44228,10.0,Critical,10.0.4.41,tcp,8080,Apache Log4j Remote Code Execution (Log4Shell)
+109427,CVE-2018-1335,8.1,High,10.0.3.30,tcp,9998,Apache Tika Server Command Injection
+109427,CVE-2018-1335,8.1,High,10.0.4.40,tcp,9998,Apache Tika Server Command Injection
+97833,CVE-2017-0144,8.1,High,10.0.2.21,tcp,445,MS17-010: Windows SMB Remote Code Execution (EternalBlue)
+97833,CVE-2017-0144,8.1,High,10.0.6.60,tcp,445,MS17-010: Windows SMB Remote Code Execution (EternalBlue)
+125313,CVE-2019-0708,9.8,Critical,10.0.4.40,tcp,3389,Remote Desktop Services RCE (BlueKeep)
+73412,CVE-2014-0160,7.5,High,10.0.1.11,tcp,443,OpenSSL Heartbeat Information Disclosure (Heartbleed)
+151440,CVE-2021-34527,8.8,High,10.0.6.60,tcp,445,Windows Print Spooler RCE (PrintNightmare)
+140657,CVE-2020-1472,10.0,Critical,10.0.2.20,tcp,135,Netlogon Elevation of Privilege (Zerologon)
+185479,CVE-2023-4966,7.5,High,10.0.1.10,tcp,443,Citrix NetScaler Information Disclosure (Citrix Bleed)
+94437,CVE-2016-2183,7.5,High,10.0.2.21,tcp,3389,SSL 64-bit Block Size Cipher Suites Supported (SWEET32)
+94437,CVE-2016-2183,7.5,High,10.0.5.50,tcp,443,SSL 64-bit Block Size Cipher Suites Supported (SWEET32)
+187315,CVE-2023-48795,5.9,Medium,10.0.1.11,tcp,22,SSH Terrapin Prefix Truncation Weakness
+187315,CVE-2023-48795,5.9,Medium,10.0.4.40,tcp,22,SSH Terrapin Prefix Truncation Weakness
+158974,CVE-2022-0778,7.5,High,10.0.1.11,tcp,443,OpenSSL Infinite Loop in BN_mod_sqrt()
+153584,CVE-2021-41773,7.5,High,10.0.5.50,tcp,80,Apache HTTP Server Path Traversal
+153584,CVE-2021-41773,7.5,High,10.0.4.41,tcp,80,Apache HTTP Server Path Traversal
+201194,CVE-2024-6387,8.1,High,10.0.1.10,tcp,22,OpenSSH Signal Handler Race Condition (regreSSHion)
+201194,CVE-2024-6387,8.1,High,10.0.4.41,tcp,22,OpenSSH Signal Handler Race Condition (regreSSHion)
+161730,CVE-2022-26134,9.8,Critical,10.0.5.50,tcp,8090,Atlassian Confluence OGNL Injection RCE

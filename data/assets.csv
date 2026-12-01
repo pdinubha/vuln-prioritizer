@@ -1,0 +1,10 @@
+host,hostname,criticality,internet_exposed,owner
+10.0.1.10,web-prod-01,high,yes,web-team
+10.0.1.11,web-prod-02,high,yes,web-team
+10.0.2.20,dc-01,high,no,identity-team
+10.0.2.21,file-srv-01,medium,no,it-ops
+10.0.3.30,docparse-01,medium,yes,platform-team
+10.0.4.40,dev-jump-01,low,no,dev-team
+10.0.4.41,test-app-01,low,no,qa-team
+10.0.5.50,wiki-01,medium,yes,it-ops
+10.0.6.60,print-srv-01,low,no,it-ops
